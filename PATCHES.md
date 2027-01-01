@@ -1,7 +1,8 @@
 # Our patches on xcap
 
 Base: upstream `master` at `8717bb3` (`v0.11.0` plus the Windows fix #313). Products build branch `sharex` at a
-pinned commit. Check this list against the branch: `git log --no-merges 8717bb3..HEAD`.
+pinned commit: [ShareX-Canary](https://github.com/ShareX/ShareX-Canary) and
+[ShareX-GPUI](https://github.com/ShareX/ShareX-GPUI). Check this list against the branch: `git log --no-merges 8717bb3..HEAD`.
 
 | # | Where | What was wrong | Commit | Upstream |
 |---|---|---|---|---|
